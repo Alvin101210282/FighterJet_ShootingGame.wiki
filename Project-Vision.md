@@ -49,15 +49,7 @@ Critical project risks must be assessed before the development period as to redu
 | git diff     | git diff       | git diff       |               |
 
 ## 7.  Assumptions:A list of key assumptions and decisions (if applicable).
-* The team will use the C# to program the product throughout the entire development process as the team should have the proficiency in the programming language.  
 
-* It is assumed that the team will have enough knowledge to implement the features for the product. 
-
-* The team will understand the product goals to be achieved 
-
-* The team should have enough resources in order to carry out this development process such as having a laptop and WIFI access. 
-
-* The team will have the right set of attitudes to carry out the responsibilities.  
 
 ## 8.  Software development process:An indication of the process being followed (if applicable).
 The team decided to follow the disciplined agile delivery (DAD) software development process. DAD is a closer approach to agile solution delivery. 
