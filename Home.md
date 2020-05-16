@@ -1,1 +1,1 @@
-Welcome to the FighterJet_ShootingGame wiki!
+Welcome to the FighterJet_Shooting Game
