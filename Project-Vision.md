@@ -1,12 +1,12 @@
 ## 1.  Executive Summary
-This report contains the steps on addressing the project vision in order to fulfill requirements of the stakeholders. The product the team will be working on is a game called Jet Fighter Shooting game.  This game involve player controlling a plane on their side, trying to shoot down enemy plane on the other side. With this idea in mind, the current product lacks attractiveness and improvement must be made. In this development process, the DAD framework is followed as being used as guidelines. In the case of this report, the team begins with the first phase which is the inception phase. 
+   This report contains the steps on addressing the project vision in order to fulfill requirements of the stakeholders. The product the team will be working on is a game called Jet Fighter Shooting game.  This game involve player controlling a plane on their side, trying to shoot down enemy plane on the other side. With this idea in mind, the current product lacks attractiveness and improvement must be made. In this development process, the DAD framework is followed as being used as guidelines. In the case of this report, the team begins with the first phase which is the inception phase. 
 
-Throughout the inception phase, few aspects that were identified and covered on, as there are identifying the vision for the project, bringing stakeholders to agreement around the vision, identifying the initial requirements, technical strategy and project plan, setting up work environment, having to form initial team, and finally identifying the possibly risks.   
+   Throughout the inception phase, few aspects that were identified and covered on, as there are identifying the vision for the project, bringing stakeholders to agreement around the vision, identifying the initial requirements, technical strategy and project plan, setting up work environment, having to form initial team, and finally identifying the possibly risks.   
 
-## 2.  Problem: The business problem that is being addressed and the value to your organization of doing so. 
- The team realize that the game lacks innovation and requires new ideas to be implemented into the game. Current product has similarity like the existing market products or may even lack features to be a complete game. The current game has no clear objective as it is very basic. Furthermore, the game has various bugs at the initial stage already such as the enemy plane are not appearing consistently on the UI display and the speed on the player’s plane is not regulated on a certain extent. The game generally lacks value to entertainment users.  Therefore, with the agreement from the product owner, the team intends to add on additional features to increase the uniqueness of the game in order to provide new challenges to enhance the gaming experience.  
+## 2.  Problem Statement
+   The team realize that the game lacks innovation and requires new ideas to be implemented into the game. Current product has similarity like the existing market products or may even lack features to be a complete game. The current game has no clear objective as it is very basic. Furthermore, the game has various bugs at the initial stage already such as the enemy plane are not appearing consistently on the UI display and the speed on the player’s plane is not regulated on a certain extent. The game generally lacks value to entertainment users.  Therefore, with the agreement from the product owner, the team intends to add on additional features to increase the uniqueness of the game in order to provide new challenges to enhance the gaming experience.  
 
-## 3.  Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
+## 3.  Initial architecture
 The team consider following the MVC architecture model for the project development process. The framework consists of three components which are Model, View and Controller. Each of these components are assigned specifically to handle the development aspects of an application.  
 <img src="https://github.com/Alvin101210282/FighterJet_ShootingGame/blob/master/model-view-controller-light-blue.png" alt="MVC architecture" width="500" height="500"/>
 
@@ -20,7 +20,7 @@ Regarding the alternatives that is considered by the team, the team was aware of
     
 
 
-## 4.  Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram.
+## 4.  Scope/initial requirements
 
 The scope for this development is mainly to develop and improve the game product which focuses on achieving the goals of stakeholders. The current game seeks for improvement, and therefore our team’s target is to upgrade the game into something generally completer and more playable. For the initial requirements, the team are to use goals driven strategy as it will provide the team with great flexibility on how we can decide and approach on a solution. Basically, the goals in this strategy can be captured into a list and be made available for members of the team involved in the project. Goals here are mainly referred to the goals of the stakeholders in what is there to achieve through the product. 
 
@@ -38,7 +38,8 @@ The scope for this development is mainly to develop and improve the game product
 
 ![Use case diagram](https://github.com/Alvin101210282/FighterJet_ShootingGame/blob/master/Distinction_Task_1.png)
 
-## 5.  Release plan:The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
+## 5.  Release plan
+
 
 ## 6.  Risks:A list of the critical project risks, mitigation strategies, and contingency plans.
 Critical project risks must be assessed before the development period as to reduce losses and to predict shortcomings that may occur in the future. The team were to make a list of risks, including the mitigation strategy.  
@@ -63,9 +64,9 @@ Critical project risks must be assessed before the development period as to redu
 ## 8.  Software development process:An indication of the process being followed (if applicable).
 The team decided to follow the disciplined agile delivery (DAD) software development process. DAD is a closer approach to agile solution delivery. 
  
- Supports a set of roles which is primary and supporting roles. Primary roles are stakeholder, team member, team leader, product owner and architecture owner. Supporting roles are specialist, domain expert or subject matter expert, technical expert, independent tester and integrator. In comparison with Scrum, DAD involved with ten roles as the focus of DAD is on the all aspects of solution delivery and full delivery lifecycle.  
+Supports a set of roles which is primary and supporting roles. Primary roles are stakeholder, team member, team leader, product owner and architecture owner. Supporting roles are specialist, domain expert or subject matter expert, technical expert, independent tester and integrator. In comparison with Scrum, DAD involved with ten roles as the focus of DAD is on the all aspects of solution delivery and full delivery lifecycle.  
  
- In DAD each team member will have one or more roles and member will switch their role over the time. Some role can have zero or more people performing it within sometime.  Roles do not equal to positions. DAD is a hyrbrid approach which extends from Scrum with includes the Extreme Programming (XP), Agile Modeling(AM), Unified Process (UP), Kanban, Software Development, Lean, SAFe, LeSS etc.  
+In DAD each team member will have one or more roles and member will switch their role over the time. Some role can have zero or more people performing it within sometime.  Roles do not equal to positions. DAD is a hyrbrid approach which extends from Scrum with includes the Extreme Programming (XP), Agile Modeling(AM), Unified Process (UP), Kanban, Software Development, Lean, SAFe, LeSS etc.  
  
 Disciplined Agile Delivery (DAD) consist of four life cycle of development: 
  
