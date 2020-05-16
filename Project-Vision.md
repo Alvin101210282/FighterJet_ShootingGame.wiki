@@ -126,7 +126,7 @@ The team consists of three members which will be involve in the development proc
 
 * Alan (Member) 
 
-However, team members will have cross-functional roles.  
+However, team members besides team lead will have cross-functional roles. Throughout the inception phase, the team will distribute tasks such as creating the GitHub repository, communication servers, product vision board and product vision statement and document accordingly.  
 
 ### b.   communication plans
 The team will use various communication platforms in order to keep in touch, to report to each other and most importantly to plan the development process. The list below will display the communications tools being used: 
