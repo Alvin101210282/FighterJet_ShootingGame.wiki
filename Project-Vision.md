@@ -45,6 +45,49 @@ The scope for this development is mainly to develop and improve the game product
 ## 7.  Assumptions:A list of key assumptions and decisions (if applicable).
 
 ## 8.  Software development process:An indication of the process being followed (if applicable).
+The team decided to follow the disciplined agile delivery (DAD) software development process. DAD is a closer approach to agile solution delivery. 
+ 
+ Supports a set of roles which is primary and supporting roles. Primary roles are stakeholder, team member, team leader, product owner and architecture owner. Supporting roles are specialist, domain expert or subject matter expert, technical expert, independent tester and integrator. In comparison with Scrum, DAD involved with ten roles as the focus of DAD is on the all aspects of solution delivery and full delivery lifecycle.  
+ 
+ In DAD each team member will have one or more roles and member will switch their role over the time. Some role can have zero or more people performing it within sometime.  Roles do not equal to positions. DAD is a hyrbrid approach which extends from Scrum with includes the Extreme Programming (XP), Agile Modeling(AM), Unified Process (UP), Kanban, Software Development, Lean, SAFe, LeSS etc.  
+ 
+Disciplined Agile Delivery (DAD) consist of four life cycle of development: 
+ 
+1) Agile Delivery Lifecycle was extended from Scrum. 
+ 
+2) Lean Lifecycle is an advanced concept which laid on top of Scrum which requires discipline and self-awareness. Lean lifecycles focus on minimizing work in process, maximizing flow, a continuous stream of work, and reducing bottlenecks. 
+ 
+3) Continuous Lean and Agile Delivery Lifecycles:  
+The focus of this lifecycle is mainly on construction and transition stage as the teams is required to be familiar with continuous integration and continuous deployment and other Disciplined DevOps strategies. Continuous lean and agile delivery lifecycles involve with the stages of product is shipped into production or the marketplace on a very regular basis. 
+ 
+ 
+4) Exploratory (Lean Startup) Lifecycle: 
+Based on the feedback from the stakeholders, the team must provide a new and testable solutions.  The team will require to explore the existing needs on the market. Exploratory lifecycle can be a replacement for the Inception phase of other DAD lifecycles to be used continuously or validate the vision throughout the lifecycle. 
+ 
+Disciplined Agile Delivery (DAD) goals for three stages: 
+1) Inception (Ensure the team is on the same goal) 
+* Form Team 
+* Align with Enterprise Direction 
+* Develop Common Project Vision 
+* Explore Scope 
+* Identify Architecture Strategy 
+* Plan the Release 
+* Develop Test Strategy 
+* Develop Common Vision 
+* Secure Funding 
+ 
+2) Construction (Building a consumable solution gradually) 
+* Prove Architecture Early 
+* Address Changing Stakeholder Needs 
+* Produce Potentially Consumable Solution 
+* Improve Quality 
+* Accelerate Value Delivery 
+ 
+3) Transition (Release the solution into the production) 
+* Ensure Production Readiness 
+* Deploy the Solution 
+ 
+Disciplined Agile Delivery is most suitable for small or medium sized projects. However, projects of all sizes can made through DAD method. 
 
 ## 9.Other project details (where applicable): 
 ### a.  team makeup (resourcing plan)
