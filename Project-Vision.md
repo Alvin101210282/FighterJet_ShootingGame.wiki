@@ -41,8 +41,23 @@ The scope for this development is mainly to develop and improve the game product
 ## 5.  Release plan:The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 
 ## 6.  Risks:A list of the critical project risks, mitigation strategies, and contingency plans.
+Critical project risks must be assessed before the development period as to reduce losses and to predict shortcomings that may occur in the future. The team were to make a list of risks, including the mitigation strategy.  
+
+| No.  | Center-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |     :---:      |          ---: |
+| git status   | git status     | git status     |               |
+| git diff     | git diff       | git diff       |               |
 
 ## 7.  Assumptions:A list of key assumptions and decisions (if applicable).
+* The team will use the C# to program the product throughout the entire development process as the team should have the proficiency in the programming language.  
+
+* It is assumed that the team will have enough knowledge to implement the features for the product. 
+
+* The team will understand the product goals to be achieved 
+
+* The team should have enough resources in order to carry out this development process such as having a laptop and WIFI access. 
+
+* The team will have the right set of attitudes to carry out the responsibilities.  
 
 ## 8.  Software development process:An indication of the process being followed (if applicable).
 The team decided to follow the disciplined agile delivery (DAD) software development process. DAD is a closer approach to agile solution delivery. 
@@ -91,9 +106,27 @@ Disciplined Agile Delivery is most suitable for small or medium sized projects. 
 
 ## 9.Other project details (where applicable): 
 ### a.  team makeup (resourcing plan)
+The team consists of three members which will be involve in the development process of the product. The basic roles are stated as below: 
+
+* Jibril (Team Leader) 
+
+* Kuan Hao (Deputy Team Leader) 
+
+* Alan (Member) 
+
+However, team members will have cross-functional roles.  
 
 ### b.   communication plans
+The team will use various communication platforms in order to keep in touch, to report to each other and most importantly to plan the development process. The list below will display the communications tools being used: 
+
+* Discord – Used to have meetings or discussion regarding the development. Files can be shared through the platform too, such as references, images, zip files and many others.  
+
+* WhatsApp – mainly used to communicate when on the move or need confirmation as soon as possible. Besides that, this may be used for single communication and an alternative for sending files in case of any issues faced with discord.  
+
+* Email – may use email for formal invitation to application and to send documents that may vary in sizes.  
 
 ### c.  escalation procedures, and
+In case of emergency, the team will have a meeting in order to brainstorm solutions and ideas to try and solve the problem that is affecting the progress or the product value. 
 
 ### d.   governance strategy.
+In the situation where the team are unable to solve the issues being faced, especially when it is an emergency case, the team can possibly resort to consulting with the supervisor.  
