@@ -85,7 +85,7 @@ Disciplined Agile Delivery (DAD) goals for three stages:
  
 3) Transition (Release the solution into the production) 
 * Ensure Production Readiness 
-* Deploy the Solut 
+* Deploy the Solution 
  
 Disciplined Agile Delivery is most suitable for small or medium sized projects. However, projects of all sizes can made through DAD method. 
 
