@@ -1,7 +1,7 @@
 ## 1.  Executive Summary
-   This report contains the steps on addressing the project vision in order to fulfill requirements of the stakeholders. The product the team will be working on is a game called Jet Fighter Shooting game.  This game involve player controlling a plane on their side, trying to shoot down enemy plane on the other side. With this idea in mind, the current product lacks attractiveness and improvement must be made. In this development process, the DAD framework is followed as being used as guidelines. In the case of this report, the team begins with the first phase which is the inception phase. 
+This report contains the steps on addressing the project vision in order to fulfill requirements of the stakeholders. The product the team will be working on is a game called Jet Fighter Shooting game.  This game involve player controlling a plane on their side, trying to shoot down enemy plane on the other side. With this idea in mind, the current product lacks attractiveness and improvement must be made. In this development process, the DAD framework is followed as being used as guidelines. In the case of this report, the team begins with the first phase which is the inception phase. 
 
-   Throughout the inception phase, few aspects that were identified and covered on, as there are identifying the vision for the project, bringing stakeholders to agreement around the vision, identifying the initial requirements, technical strategy and project plan, setting up work environment, having to form initial team, and finally identifying the possibly risks.   
+Throughout the inception phase, few aspects that were identified and covered on, as there are identifying the vision for the project, bringing stakeholders to agreement around the vision, identifying the initial requirements, technical strategy and project plan, setting up work environment, having to form initial team, and finally identifying the possibly risks.   
 
 ## 2.  Problem Statement
    The team realize that the game lacks innovation and requires new ideas to be implemented into the game. Current product has similarity like the existing market products or may even lack features to be a complete game. The current game has no clear objective as it is very basic. Furthermore, the game has various bugs at the initial stage already such as the enemy plane are not appearing consistently on the UI display and the speed on the player’s plane is not regulated on a certain extent. The game generally lacks value to entertainment users.  Therefore, with the agreement from the product owner, the team intends to add on additional features to increase the uniqueness of the game in order to provide new challenges to enhance the gaming experience.  
@@ -39,9 +39,19 @@ The scope for this development is mainly to develop and improve the game product
 ![Use case diagram](https://github.com/Alvin101210282/FighterJet_ShootingGame/blob/master/Distinction_Task_1.png)
 
 ## 5.  Release plan
+Below is the high level Gantt Diagram use to display the the duration of the project and also the expected release date.
+
+<img src="https://github.com/Alvin101210282/FighterJet_ShootingGame/blob/master/Gantt%20Diagram.jpg" alt="Gantt Diagram Table"/>
+
+_The table containing the tasks and dates._
 
 
-## 6.  Risks:A list of the critical project risks, mitigation strategies, and contingency plans.
+<img src="https://github.com/Alvin101210282/FighterJet_ShootingGame/blob/master/Gantt%20Diagram%202.jpg" alt="Gantt Diagram"/>
+
+
+_The Gantt Diagram._
+
+## 6.  Risks
 Critical project risks must be assessed before the development period as to reduce losses and to predict shortcomings that may occur in the future. The team were to make a list of risks, including the mitigation strategy.  
 
 | No.  | Critical Project risks | Mitigation strategies | Contingency plans  |
@@ -50,7 +60,7 @@ Critical project risks must be assessed before the development period as to redu
 | 2.      | Allocated time for the product development or improvement may not be sufficient        | The team must plan the development process in detail in order to have a strict schedule to be able to the meet deadlines. As the tasks will be divided equally for each member of the team, the team should set deadlines for each task, set as goals.       | Categorize the task into different priorities as to which may support the ideal final product. This may help to cope with contingencies and not jeopardize the product in case of shortcomings.               |
 | 3.     | Team members might not be free altogether at the same time to cope with the workload which may slow down development progress.  |Encourage to have frequent meeting such as scrum meeting, as to report on progress and to discuss about each of team members time management.  |Assign tasks efficiently as in to understand each other’s strength and weaknesses, to push for the best progress rate with the time given.  |
 
-## 7.  Assumptions:A list of key assumptions and decisions (if applicable).
+## 7.  Assumptions
 * The team will use the C# to program the product throughout the entire development process as the team should have the proficiency in the programming language.
 
 * It is assumed that the team will have enough knowledge to implement the features for the product.
@@ -61,7 +71,7 @@ Critical project risks must be assessed before the development period as to redu
 
 * The team will have the right set of attitudes to carry out the responsibilities.
 
-## 8.  Software development process:An indication of the process being followed (if applicable).
+## 8.  Software development process
 The team decided to follow the disciplined agile delivery (DAD) software development process. DAD is a closer approach to agile solution delivery. 
  
 Supports a set of roles which is primary and supporting roles. Primary roles are stakeholder, team member, team leader, product owner and architecture owner. Supporting roles are specialist, domain expert or subject matter expert, technical expert, independent tester and integrator. In comparison with Scrum, DAD involved with ten roles as the focus of DAD is on the all aspects of solution delivery and full delivery lifecycle.  
@@ -106,7 +116,7 @@ Disciplined Agile Delivery (DAD) goals for three stages:
  
 Disciplined Agile Delivery is most suitable for small or medium sized projects. However, projects of all sizes can made through DAD method. 
 
-## 9.Other project details (where applicable): 
+## 9.Other project details 
 ### a.  team makeup (resourcing plan)
 The team consists of three members which will be involve in the development process of the product. The basic roles are stated as below: 
 
