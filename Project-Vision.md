@@ -116,7 +116,7 @@ Disciplined Agile Delivery (DAD) goals for three stages:
  
 Disciplined Agile Delivery is most suitable for small or medium sized projects. However, projects of all sizes can made through DAD method. 
 
-## 9.Other project detail 
+## 9.Other project details 
 ### a.  team makeup (resourcing plan)
 The team consists of three members which will be involve in the development process of the product. The basic roles are stated as below: 
 
